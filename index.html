@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <title>Generator de Vrăji</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #1e1e2f;
+      color: #f5f5f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .container {
+      background: #2b2b40;
+      padding: 20px;
+      border-radius: 8px;
+      width: 400px;
+      text-align: center;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      margin: 8px 0;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 15px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .spell-box {
+      margin-top: 15px;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Generator de Vrăji</h1>
+
+    <div class="spell-box" id="spellBox">
+      Apasă butonul pentru a genera o vrajă
+    </div>
+
+    <ul id="spellList">
+      <li><strong>Ignis</strong> – „Flamma orior”</li>
+      <li><strong>Aqua</strong> – „Unda surgit”</li>
+      <li><strong>Terra</strong> – „Saxa moveo”</li>
+      <li><strong>Aer</strong> – „Ventus voco”</li>
+    </ul>
+
+    <button onclick="genereazaVraja()">Generează vrajă</button>
+  </div>
+
+  <script>
+    const vraji = [
+      "Ignis – Flamma orior",
+      "Aqua – Unda surgit",
+      "Terra – Saxa moveo",
+      "Aer – Ventus voco"
+    ];
+
+    function genereazaVraja() {
+      const random = Math.floor(Math.random() * vraji.length);
+      document.getElementById("spellBox").textContent = vraji[random];
+    }
+  </script>
+</body>
+</html>
